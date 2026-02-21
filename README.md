@@ -11,10 +11,10 @@ REST API для управления списком товаров (украше
 
 ```bash
 # Клонировать репозиторий
-git clone <ссылка на ваш репозиторий>
+git clone https://github.com/katshuuu/veresk_api_shop.git
 
 # Перейти в папку проекта
-cd <название папки>
+cd veresk_api_shop
 
 # Установить зависимости
 npm install
